@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#080A0E;color:#E9EDF5;font-family:"PingFang SC",-apple-system,sans-serif;padding:30px 34px 36px}
+  .head{display:flex;align-items:baseline;gap:14px;margin-bottom:3px}
+  h1{font-size:18px;font-weight:600;margin:0}
+  .tag{font-size:10px;color:#0B1A1E;background:#2DD4BF;border-radius:20px;padding:3px 9px;font-weight:600}
+  .sub{font-size:11.5px;color:#78828F;margin:0 0 22px;line-height:1.6}
+  .sub b{color:#B9C4D2;font-weight:500}
+  .grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;max-width:1380px}
+  .card{background:#0E1117;border:1px solid #1B2029;border-radius:15px;padding:15px 14px 13px;display:flex;flex-direction:column}
+  .big{display:flex;justify-content:center;padding:1px 0 12px}
+  .big img{width:112px;height:112px;border-radius:26px;box-shadow:0 8px 22px rgba(0,0,0,.5)}
+  .no{font-size:9.5px;color:#4F5967;letter-spacing:.14em;margin-bottom:5px}
+  .name{font-size:13px;font-weight:600;margin-bottom:5px}
+  .dual{font-size:10.5px;color:#2DD4BF;line-height:1.45;margin-bottom:5px;min-height:30px}
+  .desc{font-size:10.5px;color:#8B95A3;line-height:1.55;min-height:48px}
+  .sizes{display:flex;align-items:flex-end;gap:13px;margin-top:auto;padding-top:11px;border-top:1px solid #191E27}
+  .s48{width:48px;height:48px;border-radius:11px}
+  .s32{width:32px;height:32px;border-radius:7px}
+  .s16{width:16px;height:16px;border-radius:4px}
+  .lb{font-size:9px;color:#4F5967;margin-left:auto;align-self:center}
+  .bars{max-width:1380px;margin-top:20px}
+  .bar{display:flex;align-items:center;gap:16px;border-radius:11px;padding:10px 16px;margin-bottom:8px}
+  .bar.light{background:#F1F3F5}
+  .bar.mid{background:#DDE1E6}
+  .bar.dark{background:#202329}
+  .bar .fake{width:17px;height:17px;border-radius:4px;background:#AAB2BC;opacity:.5}
+  .bar.dark .fake{background:#4E5663}
+  .bar img{width:18px;height:18px}
+  .bar .cap{margin-left:auto;font-size:10px;color:#7A838F}
+  .bar.light .cap,.bar.mid .cap{color:#6B7480}
+</style></head><body>
+<div class="head"><h1>抓流 GrabStream · 结构再发散</h1><span class="tag">不是字母加装饰</span></div>
+<p class="sub">每版只讲一件事：<b>一个笔画同时承担两层意思</b>。字母标先放下——下载器图标的第一任务是在 16px 被认出，第二任务才是被记住。</p>
+<div class="grid">
+  <div class="card">
+    <div class="big"><img src="icons/K1-wave-arrow.svg"></div>
+    <div class="no">01</div><div class="name">波即箭</div>
+    <div class="dual">远看箭头，近看水流</div>
+    <div class="desc">箭杆就是一段波。16px 只读得出「下载」，放大才看见它在流动 — 这正是「抓流」两个字的分工。</div>
+    <div class="sizes"><img class="s48" src="icons/K1-wave-arrow.svg"><img class="s32" src="icons/K1-wave-arrow.svg"><img class="s16" src="icons/K1-wave-arrow.svg"><span class="lb">48 / 32 / 16</span></div>
+  </div>
+  <div class="card">
+    <div class="big"><img src="icons/K2-capture-frame.svg"></div>
+    <div class="no">02</div><div class="name">框住那一段</div>
+    <div class="dual">框是选区，亮块是战利品</div>
+    <div class="desc">四角框住画面，中间那段流被「点亮」成实体。框选 → 凝固 → 收下，三步压成一个静态画面。</div>
+    <div class="sizes"><img class="s48" src="icons/K2-capture-frame.svg"><img class="s32" src="icons/K2-capture-frame.svg"><img class="s16" src="icons/K2-capture-frame.svg"><span class="lb">48 / 32 / 16</span></div>
+  </div>
+  <div class="card">
+    <div class="big"><img src="icons/K3-reel.svg"></div>
+    <div class="no">03</div><div class="name">卷盘</div>
+    <div class="dual">一条流被卷成一个点</div>
+    <div class="desc">螺旋从外圈一路收紧，末端落成实心点。卷=收，盘=视频的物理载体。曲线最耐看，也最像「流」。</div>
+    <div class="sizes"><img class="s48" src="icons/K3-reel.svg"><img class="s32" src="icons/K3-reel.svg"><img class="s16" src="icons/K3-reel.svg"><span class="lb">48 / 32 / 16</span></div>
+  </div>
+  <div class="card">
+    <div class="big"><img src="icons/K4-cut.svg"></div>
+    <div class="no">04</div><div class="name">剪一刀</div>
+    <div class="dual">断口是实心的</div>
+    <div class="desc">流被剪断、错位，两个断面用实心色封口。剪辑思维里最日常的动作，直接说清「截取一段」。</div>
+    <div class="sizes"><img class="s48" src="icons/K4-cut.svg"><img class="s32" src="icons/K4-cut.svg"><img class="s16" src="icons/K4-cut.svg"><span class="lb">48 / 32 / 16</span></div>
+  </div>
+  <div class="card">
+    <div class="big"><img src="icons/K5-funnel.svg"></div>
+    <div class="no">05</div><div class="name">漏斗</div>
+    <div class="dual">碎流落成一块成品</div>
+    <div class="desc">上游是散点，下游是一块规整的成品 — 选清晰度、挑格式，本质上就是过滤。三角轮廓在 16px 也不会散。</div>
+    <div class="sizes"><img class="s48" src="icons/K5-funnel.svg"><img class="s32" src="icons/K5-funnel.svg"><img class="s16" src="icons/K5-funnel.svg"><span class="lb">48 / 32 / 16</span></div>
+  </div>
+</div>
+<div class="bars">
+  <div class="bar light"><div class="fake"></div><div class="fake"></div><img src="icons/K1-wave-arrow.svg"><img src="icons/K2-capture-frame.svg"><img src="icons/K3-reel.svg"><img src="icons/K4-cut.svg"><img src="icons/K5-funnel.svg"><div class="fake"></div><span class="cap">浅色工具栏 · 实况 18px</span></div>
+  <div class="bar mid"><div class="fake"></div><div class="fake"></div><img src="icons/K1-wave-arrow.svg"><img src="icons/K2-capture-frame.svg"><img src="icons/K3-reel.svg"><img src="icons/K4-cut.svg"><img src="icons/K5-funnel.svg"><div class="fake"></div><span class="cap">中灰工具栏 · 实况 18px</span></div>
+  <div class="bar dark"><div class="fake"></div><div class="fake"></div><img src="icons/K1-wave-arrow.svg"><img src="icons/K2-capture-frame.svg"><img src="icons/K3-reel.svg"><img src="icons/K4-cut.svg"><img src="icons/K5-funnel.svg"><div class="fake"></div><span class="cap">深色工具栏 · 实况 18px</span></div>
+</div>
+</body></html>

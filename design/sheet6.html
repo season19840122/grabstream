@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#07090C;color:#E9EDF5;font-family:"PingFang SC",-apple-system,sans-serif;padding:30px 34px 34px}
+  .head{display:flex;align-items:center;gap:12px;margin-bottom:4px}
+  h1{font-size:18px;font-weight:600;margin:0}
+  .tag{font-size:10px;color:#04201C;background:#2DD4BF;border-radius:20px;padding:3px 9px;font-weight:700}
+  .sub{font-size:11.5px;color:#77818E;margin:0 0 22px;line-height:1.65;max-width:1100px}
+  .sub b{color:#C3CCD8;font-weight:500}
+  .grid{display:grid;grid-template-columns:repeat(5,1fr);gap:13px;max-width:1400px}
+  .card{background:#0D1015;border:1px solid #1A1F28;border-radius:15px;padding:15px 14px 13px;display:flex;flex-direction:column;position:relative}
+  .card.pick{border-color:#1E5F57;background:#0C1316}
+  .pickmark{position:absolute;top:-9px;right:12px;font-size:9px;font-weight:700;color:#04201C;background:#2DD4BF;padding:3px 8px;border-radius:20px}
+  .big{display:flex;justify-content:center;padding:1px 0 13px}
+  .big img{width:118px;height:118px;border-radius:27px;box-shadow:0 10px 26px rgba(0,0,0,.55)}
+  .no{font-size:9px;color:#4C5665;letter-spacing:.16em;margin-bottom:5px}
+  .name{font-size:13.5px;font-weight:600;margin-bottom:6px}
+  .dual{font-size:10.5px;color:#2DD4BF;line-height:1.5;margin-bottom:6px;min-height:32px}
+  .desc{font-size:10.5px;color:#8A94A2;line-height:1.6;min-height:66px}
+  .sizes{display:flex;align-items:flex-end;gap:12px;margin-top:auto;padding-top:11px;border-top:1px solid #181D26}
+  .s48{width:48px;height:48px;border-radius:11px}
+  .s32{width:32px;height:32px;border-radius:7px}
+  .s16{width:16px;height:16px;border-radius:4px}
+  .lb{font-size:9px;color:#4C5665;margin-left:auto;align-self:center}
+  .bars{max-width:1400px;margin-top:18px}
+  .bar{display:flex;align-items:center;gap:15px;border-radius:11px;padding:9px 15px;margin-bottom:7px}
+  .bar.light{background:#F2F4F6}
+  .bar.mid{background:#DBDFE4}
+  .bar.dark{background:#1F2228}
+  .bar .fake{width:17px;height:17px;border-radius:4px;background:#A9B1BB;opacity:.45}
+  .bar.dark .fake{background:#4C5461}
+  .bar img{width:18px;height:18px}
+  .bar .cap{margin-left:auto;font-size:10px;color:#6E7783}
+</style></head><body>
+<div class="head"><h1>抓流 GrabStream · 四个终选</h1><span class="tag">砍到只剩能打的</span></div>
+<p class="sub">上一版 5 个里，<b>漏斗</b>像鸡尾酒杯、<b>双流汇一</b>像盆栽、<b>四角框</b>中间那块像文本光标——全砍了。留下的是缩到 16px 还站得住、而且<b>形和义是同一件事</b>的四个。</p>
+<div class="grid">
+  <div class="card">
+    <div class="big"><img src="icons/L1-wave-arrow.svg"></div>
+    <div class="no">01</div><div class="name">波即箭</div>
+    <div class="dual">箭杆就是一段流</div>
+    <div class="desc">同一个笔画，远近两种读法：16px 只看见向下箭头，128px 才看见它在流动。托盘用青色，是因为「接住」才是这个动作的重点。</div>
+    <div class="sizes"><img class="s48" src="icons/L1-wave-arrow.svg"><img class="s32" src="icons/L1-wave-arrow.svg"><img class="s16" src="icons/L1-wave-arrow.svg"><span class="lb">48/32/16</span></div>
+  </div>
+  <div class="card">
+    <div class="big"><img src="icons/L2-pull-frame.svg"></div>
+    <div class="no">02</div><div class="name">抽一帧</div>
+    <div class="dual">一个画格被抽走，还转了角度</div>
+    <div class="desc">整组里唯一没有箭头、也没有水的。多站点＝很多格，下载＝抽走其中一格。产品感最强，像正经应用商店里的图标。</div>
+    <div class="sizes"><img class="s48" src="icons/L2-pull-frame.svg"><img class="s32" src="icons/L2-pull-frame.svg"><img class="s16" src="icons/L2-pull-frame.svg"><span class="lb">48/32/16</span></div>
+  </div>
+  <div class="card">
+    <div class="big"><img src="icons/L3-reel.svg"></div>
+    <div class="no">03</div><div class="name">卷盘</div>
+    <div class="dual">一条流收成一个点</div>
+    <div class="desc">螺旋从外圈一路收紧，末尾落成中心那一点。卷＝收，盘＝磁带胶片。唯一靠曲线取胜的一款，气质最沉稳。</div>
+    <div class="sizes"><img class="s48" src="icons/L3-reel.svg"><img class="s32" src="icons/L3-reel.svg"><img class="s16" src="icons/L3-reel.svg"><span class="lb">48/32/16</span></div>
+  </div>
+  <div class="card">
+    <div class="big"><img src="icons/L4-clip.svg"></div>
+    <div class="no">04</div><div class="name">掀起一角</div>
+    <div class="dual">网页是一张纸，抓取是捏住一角</div>
+    <div class="desc">不用箭头、不用框。抓取本来就是个手指动作，这一版把它画成了纸被掀起来的物理结果——全组唯一有「手感」的。</div>
+    <div class="sizes"><img class="s48" src="icons/L4-clip.svg"><img class="s32" src="icons/L4-clip.svg"><img class="s16" src="icons/L4-clip.svg"><span class="lb">48/32/16</span></div>
+  </div>
+  <div class="card pick">
+    <div class="pickmark">我的推荐</div>
+    <div class="big"><img src="icons/L6-curl-play.svg"></div>
+    <div class="no">04b</div><div class="name">掀起一角 · 带播放</div>
+    <div class="dual">纸＝网页，三角＝视频，掀角＝抓取</div>
+    <div class="desc">在 04 上加一个播放键，三个意思压进一个物件：这页里有视频，而我把它的角掀起来了。折叠面用灰蓝是因为那是纸的背面。</div>
+    <div class="sizes"><img class="s48" src="icons/L6-curl-play.svg"><img class="s32" src="icons/L6-curl-play.svg"><img class="s16" src="icons/L6-curl-play.svg"><span class="lb">48/32/16</span></div>
+  </div>
+</div>
+<div class="bars">
+  <div class="bar light"><div class="fake"></div><div class="fake"></div><img src="icons/L1-wave-arrow.svg"><img src="icons/L2-pull-frame.svg"><img src="icons/L3-reel.svg"><img src="icons/L4-clip.svg"><img src="icons/L6-curl-play.svg"><div class="fake"></div><span class="cap">浅色工具栏 · 实况 18px</span></div>
+  <div class="bar mid"><div class="fake"></div><div class="fake"></div><img src="icons/L1-wave-arrow.svg"><img src="icons/L2-pull-frame.svg"><img src="icons/L3-reel.svg"><img src="icons/L4-clip.svg"><img src="icons/L6-curl-play.svg"><div class="fake"></div><span class="cap">中灰工具栏 · 实况 18px</span></div>
+  <div class="bar dark"><div class="fake"></div><div class="fake"></div><img src="icons/L1-wave-arrow.svg"><img src="icons/L2-pull-frame.svg"><img src="icons/L3-reel.svg"><img src="icons/L4-clip.svg"><img src="icons/L6-curl-play.svg"><div class="fake"></div><span class="cap">深色工具栏 · 实况 18px</span></div>
+</div>
+</body></html>

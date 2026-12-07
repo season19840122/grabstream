@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<style>
+  * { box-sizing:border-box; }
+  body { margin:0; background:#0B0D11; color:#E8ECF3; font-family:"PingFang SC",-apple-system,sans-serif; padding:36px 40px 44px; }
+  h1 { font-size:19px; font-weight:600; margin:0 0 4px; }
+  .sub { font-size:12px; color:#7C8798; margin:0 0 26px; }
+  .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; max-width:1180px; }
+  .card { background:#12151B; border:1px solid #1E2430; border-radius:16px; padding:18px 16px 16px; }
+  .big { display:flex; justify-content:center; padding:4px 0 16px; }
+  .big img { width:128px; height:128px; }
+  .name { font-size:14px; font-weight:600; margin-bottom:2px; }
+  .desc { font-size:11.5px; color:#8A93A3; line-height:1.5; height:36px; }
+  .sizes { display:flex; align-items:center; gap:14px; margin-top:12px; padding-top:12px; border-top:1px solid #1C222C; }
+  .sizes img { display:block; } .s48 { width:48px; height:48px; } .s16 { width:16px; height:16px; }
+  .lb { font-size:10px; color:#5D6675; }
+  .toolbar { margin-top:26px; background:#DEE1E6; border-radius:12px; padding:12px 16px; display:flex; align-items:center; gap:16px; max-width:1180px; }
+  .toolbar .fake { width:18px; height:18px; border-radius:5px; background:#9AA3AF; opacity:.55; }
+  .toolbar img { width:18px; height:18px; }
+  .toolbar .cap { margin-left:auto; font-size:11px; color:#5B6472; }
+  .toolbar.dark { background:#202329; margin-top:10px; }
+  .toolbar.dark .fake { background:#5A6270; }
+  .toolbar.dark .cap { color:#8B93A0; }
+</style></head>
+<body>
+<h1>抓流 GrabStream · 字母标四版</h1>
+<p class="sub">G = Grab，右侧波纹 = Stream，右下角标 = 下载落盘；128px 主图 + 48/16 缩放 + 工具栏 18px</p>
+<div class="grid">
+  <div class="card"><div class="big"><img src="icons/G1-g-blue.svg"></div>
+    <div class="name">G1 · 蓝底大写 G</div><div class="desc">最接近 EchoNote 的结构，深色角标压住右下角，层次最清楚。</div>
+    <div class="sizes"><img class="s48" src="icons/G1-g-blue.svg"><img class="s16" src="icons/G1-g-blue.svg"><span class="lb">48 / 16</span></div></div>
+
+  <div class="card"><div class="big"><img src="icons/G2-g-upper-cyan.svg"></div>
+    <div class="name">G2 · 青色角标</div><div class="desc">角标换成亮青，整体更跳、更轻，但和底色的对比弱于 G1。</div>
+    <div class="sizes"><img class="s48" src="icons/G2-g-upper-cyan.svg"><img class="s16" src="icons/G2-g-upper-cyan.svg"><span class="lb">48 / 16</span></div></div>
+
+  <div class="card"><div class="big"><img src="icons/G3-g-lower.svg"></div>
+    <div class="name">G3 · 小写 g 青绿底</div><div class="desc">小写更亲和、更像消费级产品；青绿底和蓝色系拉开差异。</div>
+    <div class="sizes"><img class="s48" src="icons/G3-g-lower.svg"><img class="s16" src="icons/G3-g-lower.svg"><span class="lb">48 / 16</span></div></div>
+
+  <div class="card"><div class="big"><img src="icons/G4-g-dark.svg"></div>
+    <div class="name">G4 · 墨黑底</div><div class="desc">深底 + 青波纹，最克制高级，放在深色工具栏里最稳。</div>
+    <div class="sizes"><img class="s48" src="icons/G4-g-dark.svg"><img class="s16" src="icons/G4-g-dark.svg"><span class="lb">48 / 16</span></div></div>
+</div>
+<div class="toolbar">
+  <div class="fake"></div><div class="fake"></div>
+  <img src="icons/G1-g-blue.svg"><img src="icons/G2-g-upper-cyan.svg"><img src="icons/G3-g-lower.svg"><img src="icons/G4-g-dark.svg">
+  <div class="fake"></div><span class="cap">浅色工具栏 18px</span>
+</div>
+<div class="toolbar dark">
+  <div class="fake"></div><div class="fake"></div>
+  <img src="icons/G1-g-blue.svg"><img src="icons/G2-g-upper-cyan.svg"><img src="icons/G3-g-lower.svg"><img src="icons/G4-g-dark.svg">
+  <div class="fake"></div><span class="cap">深色工具栏 18px</span>
+</div>
+</body></html>

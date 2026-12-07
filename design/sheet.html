@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; background:#0B0D11; color:#E8ECF3; font-family:"PingFang SC",-apple-system,sans-serif; padding:36px 40px 44px; }
+  h1 { font-size:19px; font-weight:600; margin:0 0 4px; letter-spacing:.3px; }
+  .sub { font-size:12px; color:#7C8798; margin:0 0 26px; }
+  .grid { display:grid; grid-template-columns:repeat(5,1fr); gap:18px; }
+  .card { background:#12151B; border:1px solid #1E2430; border-radius:16px; padding:18px 16px 16px; }
+  .big { display:flex; justify-content:center; padding:6px 0 14px; }
+  .big img { width:112px; height:112px; display:block; }
+  .name { font-size:14px; font-weight:600; margin-bottom:2px; }
+  .desc { font-size:11.5px; color:#8A93A3; line-height:1.5; height:34px; }
+  .sizes { display:flex; align-items:center; gap:14px; margin-top:12px; padding-top:12px; border-top:1px solid #1C222C; }
+  .sizes img { display:block; }
+  .sizes .s48 { width:48px; height:48px; }
+  .sizes .s16 { width:16px; height:16px; }
+  .lb { font-size:10px; color:#5D6675; }
+  .toolbar { margin-top:30px; background:#DEE1E6; border-radius:12px; padding:12px 16px; display:flex; align-items:center; gap:18px; }
+  .toolbar .fake { width:18px; height:18px; border-radius:5px; background:#9AA3AF; opacity:.55; }
+  .toolbar img { width:18px; height:18px; display:block; }
+  .toolbar .cap { margin-left:auto; font-size:11px; color:#5B6472; }
+</style></head>
+<body>
+<h1>抓流 GrabStream · 图标五版</h1>
+<p class="sub">128px 主图 · 48px 与 16px 缩放 · 底部为浏览器工具栏 18px 实际效果</p>
+<div class="grid">
+  <div class="card"><div class="big"><img src="icons/A-stream-arrow.svg"></div>
+    <div class="name">A · 流抓</div><div class="desc">下载箭头落进两道水波，直白表达「抓取视频流」。</div>
+    <div class="sizes"><img class="s48" src="icons/A-stream-arrow.svg"><img class="s16" src="icons/A-stream-arrow.svg"><span class="lb">48 / 16</span></div></div>
+
+  <div class="card"><div class="big"><img src="icons/B-play-ring.svg"></div>
+    <div class="name">B · 环抓</div><div class="desc">青色抓环包住播放键，媒体属性最强，色彩对比最高。</div>
+    <div class="sizes"><img class="s48" src="icons/B-play-ring.svg"><img class="s16" src="icons/B-play-ring.svg"><span class="lb">48 / 16</span></div></div>
+
+  <div class="card"><div class="big"><img src="icons/C-funnel.svg"></div>
+    <div class="name">C · 漏斗</div><div class="desc">多路视频流汇成一条箭头，强调「从任意站点抽取」。</div>
+    <div class="sizes"><img class="s48" src="icons/C-funnel.svg"><img class="s16" src="icons/C-funnel.svg"><span class="lb">48 / 16</span></div></div>
+
+  <div class="card"><div class="big"><img src="icons/D-glyph-liu.svg"></div>
+    <div class="name">D · 字标「流」</div><div class="desc">墨底白字加一点朱红，中文识别度最高，最有品牌感。</div>
+    <div class="sizes"><img class="s48" src="icons/D-glyph-liu.svg"><img class="s16" src="icons/D-glyph-liu.svg"><span class="lb">48 / 16</span></div></div>
+
+  <div class="card"><div class="big"><img src="icons/E-hook.svg"></div>
+    <div class="name">E · 抓钩</div><div class="desc">开口圆环接青色箭头，像钩子把流拉进本地，最抽象。</div>
+    <div class="sizes"><img class="s48" src="icons/E-hook.svg"><img class="s16" src="icons/E-hook.svg"><span class="lb">48 / 16</span></div></div>
+</div>
+<div class="toolbar">
+  <div class="fake"></div><div class="fake"></div>
+  <img src="icons/A-stream-arrow.svg"><img src="icons/B-play-ring.svg"><img src="icons/C-funnel.svg"><img src="icons/D-glyph-liu.svg"><img src="icons/E-hook.svg">
+  <div class="fake"></div><div class="fake"></div>
+  <span class="cap">工具栏 18px 实际占用</span>
+</div>
+</body></html>
